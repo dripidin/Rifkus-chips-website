@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const brushed = localFont({
@@ -80,6 +81,7 @@ export default function RootLayout({
         className={`${brushed.variable} ${walkWithMe.variable} ${boricua.variable} ${gobold.variable} antialiased`}
       >
         {children}
+        <Analytics />
       </body>
     </html>
   );
